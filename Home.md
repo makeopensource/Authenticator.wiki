@@ -3,7 +3,6 @@
 # Table of Contents
 
 * [Design Document](https://github.com/makeopensource/Authenticator/wiki/Design-Document)
-  * [Tools](https://github.com/makeopensource/Authenticator/wiki/Design-Document#tools)
   * [Goals](https://github.com/makeopensource/Authenticator/wiki/Design-Document#goals)
   * [Specifications](https://github.com/makeopensource/Authenticator/wiki/Design-Document#specifications)
   * [Resources](https://github.com/makeopensource/Authenticator/wiki/Design-Document#resources)
