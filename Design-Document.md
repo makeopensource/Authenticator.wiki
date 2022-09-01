@@ -2,12 +2,6 @@
 An authenticator app is an application that acts as a secondary device to verify your identity during logins. Authenticator (2FA) apps are meant to increase the security of account-based platforms by using your phone as an additional key needed to unlock accounts. 
 An open-source authenticator app with additional quality-of-life features that easily integrates into existing applications and offers similar/better levels of security and convenience as paid alternatives.
 
-## Tools
-- React Native: Application development software
-- Javascript: Programming Language (to be used in conjunction with React Native)
-- Expo: Demoing platform
-- MongoDB Realm React: Database storage and cloud sync platform
-
 ## Goals
 - Complete secret-key scanning and secure storage functionality
 - Develop thorough, secure, accurate, and approachable documentation
